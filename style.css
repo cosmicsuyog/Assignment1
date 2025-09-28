@@ -1,0 +1,169 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: poppins;
+}
+
+html,
+body {
+  width: 100%;
+  height: 100%;
+}
+
+main {
+  width: 100%;
+}
+
+.page1 {
+  width: 100%;
+  height: 100vh;
+}
+.heading {
+  background-color: #f4eeff;
+  padding: 20px;
+}
+
+.page1 .heading h1 {
+  text-align: center;
+  font-size: 50px;
+  color: #424874;
+  text-transform: uppercase;
+}
+
+.page1 .heading h4 {
+  text-align: center;
+  font-size: 15px;
+  font-style: italic;
+  margin-top: 10px;
+  color: #a6b1e1;
+  font-weight: 400;
+}
+
+.page1 .aboutme {
+  padding: 30px;
+  text-align: center;
+  padding-left: 100px;
+  padding-right: 100px;
+}
+.page1 .aboutme h2 {
+  text-transform: uppercase;
+  font-size: 20px;
+  margin-bottom: 10px;
+  color: #424874;
+}
+.page1 .aboutme p {
+  font-size: 10px;
+  line-height: 1;
+  margin-bottom: 20px;
+  font-weight: 300;
+}
+
+.page1 .Education {
+  margin-bottom: 30px;
+  padding: 30px;
+  text-align: center;
+  margin-left: 100px;
+  margin-right: 100px;
+  padding-left: 100px;
+  padding-right: 100px;
+  background-color: #dcd6f7;
+}
+.page1 .Education h2 {
+  text-transform: uppercase;
+  font-size: 20px;
+  margin-bottom: 10px;
+  color: #424874;
+}
+
+.page1 .Education p {
+  padding: 10px;
+  font-size: 10px;
+  line-height: 1;
+  margin-bottom: 20px;
+  font-weight: 400;
+  background-color: white;
+}
+
+.page1 .Skills {
+  margin-bottom: 30px;
+  padding: 30px;
+  text-align: center;
+  margin-left: 100px;
+  margin-right: 100px;
+  padding-left: 100px;
+  padding-right: 100px;
+  background-color: #dcd6f7;
+}
+.page1 .Skills h2 {
+  text-transform: uppercase;
+  font-size: 20px;
+  margin-bottom: 10px;
+  color: #424874;
+}
+.page1 .Skills p {
+  padding: 10px;
+  font-size: 10px;
+  line-height: 1;
+  margin-bottom: 20px;
+  font-weight: 400;
+  background-color: white;
+}
+
+.page1 .Projects {
+  margin-bottom: 30px;
+  padding: 30px;
+  text-align: center;
+  margin-left: 100px;
+  margin-right: 100px;
+  padding-left: 100px;
+  padding-right: 100px;
+  background-color: #dcd6f7;
+}
+.page1 .Projects h2 {
+  text-transform: uppercase;
+  font-size: 20px;
+  margin-bottom: 10px;
+  color: #424874;
+}
+.page1 .Projects p {
+  padding: 10px;
+  font-size: 10px;
+  line-height: 1;
+  margin-bottom: 20px;
+  font-weight: 400;
+  background-color: white;
+}
+
+.page1 .Contact {
+  margin-bottom: 30px;
+  padding: 30px;
+  text-align: center;
+  margin-left: 100px;
+  margin-right: 100px;
+  padding-left: 100px;
+  padding-right: 100px;
+  background-color: #dcd6f7;
+}
+.page1 .Contact h2 {
+  text-transform: uppercase;
+  font-size: 20px;
+  margin-bottom: 10px;
+  color: #424874;
+}
+.page1 .Contact p {
+  padding: 10px;
+  font-size: 10px;
+  line-height: 1;
+  margin-bottom: 20px;
+  font-weight: 400;
+  background-color: white;
+}
+
+footer {
+  background-color: #424874;
+  padding: 10px;
+  text-align: center;
+  color: #f4eeff;
+  font-size: 10px;
+}
