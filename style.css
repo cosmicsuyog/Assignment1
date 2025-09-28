@@ -1,3 +1,4 @@
+@import url("https://fonts.googleapis.com/css2?family=Sacramento&display=swap");
 * {
   margin: 0;
   padding: 0;
@@ -21,19 +22,20 @@ main {
 }
 .heading {
   background-color: #f4eeff;
-  padding: 20px;
+  padding: 35px;
 }
 
 .page1 .heading h1 {
   text-align: center;
-  font-size: 50px;
+  font-size: 105px;
   color: #424874;
-  text-transform: uppercase;
+  /* text-transform: uppercase; */
+  font-family: sacramento;
 }
 
 .page1 .heading h4 {
   text-align: center;
-  font-size: 15px;
+  font-size: 25px;
   font-style: italic;
   margin-top: 10px;
   color: #a6b1e1;
@@ -43,42 +45,44 @@ main {
 .page1 .aboutme {
   padding: 30px;
   text-align: center;
-  padding-left: 100px;
-  padding-right: 100px;
+  padding-left: 150px;
+  padding-right: 150px;
 }
 .page1 .aboutme h2 {
   text-transform: uppercase;
-  font-size: 20px;
-  margin-bottom: 10px;
+  font-size: 40px;
+  margin-bottom: 20px;
   color: #424874;
 }
 .page1 .aboutme p {
-  font-size: 10px;
+  font-size: 20px;
   line-height: 1;
   margin-bottom: 20px;
   font-weight: 300;
 }
 
 .page1 .Education {
-  margin-bottom: 30px;
-  padding: 30px;
+  margin-bottom: 70px;
+  padding: 70px;
   text-align: center;
-  margin-left: 100px;
-  margin-right: 100px;
-  padding-left: 100px;
-  padding-right: 100px;
+  margin-left: 150px;
+  margin-right: 150px;
+  padding-left: 150px;
+  padding-right: 150px;
   background-color: #dcd6f7;
+  /* border-radius: 12px; */
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
 }
 .page1 .Education h2 {
   text-transform: uppercase;
-  font-size: 20px;
+  font-size: 40px;
   margin-bottom: 10px;
   color: #424874;
 }
 
 .page1 .Education p {
-  padding: 10px;
-  font-size: 10px;
+  padding: 20px;
+  font-size: 20px;
   line-height: 1;
   margin-bottom: 20px;
   font-weight: 400;
@@ -86,24 +90,26 @@ main {
 }
 
 .page1 .Skills {
-  margin-bottom: 30px;
-  padding: 30px;
+  margin-bottom: 70px;
+  padding: 70px;
   text-align: center;
-  margin-left: 100px;
-  margin-right: 100px;
-  padding-left: 100px;
-  padding-right: 100px;
+  margin-left: 150px;
+  margin-right: 150px;
+  padding-left: 150px;
+  padding-right: 150px;
   background-color: #dcd6f7;
+  /* border-radius: 12px; */
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
 }
 .page1 .Skills h2 {
   text-transform: uppercase;
-  font-size: 20px;
+  font-size: 40px;
   margin-bottom: 10px;
   color: #424874;
 }
 .page1 .Skills p {
-  padding: 10px;
-  font-size: 10px;
+  padding: 20px;
+  font-size: 20px;
   line-height: 1;
   margin-bottom: 20px;
   font-weight: 400;
@@ -111,24 +117,26 @@ main {
 }
 
 .page1 .Projects {
-  margin-bottom: 30px;
-  padding: 30px;
+  margin-bottom: 70px;
+  padding: 70px;
   text-align: center;
-  margin-left: 100px;
-  margin-right: 100px;
-  padding-left: 100px;
-  padding-right: 100px;
+  margin-left: 150px;
+  margin-right: 150px;
+  padding-left: 150px;
+  padding-right: 150px;
   background-color: #dcd6f7;
+  /* border-radius: 12px; */
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
 }
 .page1 .Projects h2 {
   text-transform: uppercase;
-  font-size: 20px;
+  font-size: 40px;
   margin-bottom: 10px;
   color: #424874;
 }
 .page1 .Projects p {
-  padding: 10px;
-  font-size: 10px;
+  padding: 20px;
+  font-size: 20px;
   line-height: 1;
   margin-bottom: 20px;
   font-weight: 400;
@@ -136,24 +144,26 @@ main {
 }
 
 .page1 .Contact {
-  margin-bottom: 30px;
-  padding: 30px;
+  margin-bottom: 70px;
+  padding: 70px;
   text-align: center;
-  margin-left: 100px;
-  margin-right: 100px;
-  padding-left: 100px;
-  padding-right: 100px;
+  margin-left: 150px;
+  margin-right: 150px;
+  padding-left: 150px;
+  padding-right: 150px;
   background-color: #dcd6f7;
+  /* border-radius: 12px; */
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
 }
 .page1 .Contact h2 {
   text-transform: uppercase;
-  font-size: 20px;
+  font-size: 40px;
   margin-bottom: 10px;
   color: #424874;
 }
 .page1 .Contact p {
-  padding: 10px;
-  font-size: 10px;
+  padding: 20px;
+  font-size: 20px;
   line-height: 1;
   margin-bottom: 20px;
   font-weight: 400;
@@ -162,8 +172,8 @@ main {
 
 footer {
   background-color: #424874;
-  padding: 10px;
+  padding: 20px;
   text-align: center;
   color: #f4eeff;
-  font-size: 10px;
+  font-size: 20px;
 }
